@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DraCorazónIA | Redes y contacto</title>
+  <meta name="description" content="Hub profesional de Alejandra Montaña - DraCorazónIA. Redes sociales, proyectos, contacto y recursos." />
+  <meta name="theme-color" content="#08112d" />
+  <meta property="og:title" content="DraCorazónIA | Redes y contacto" />
+  <meta property="og:description" content="Conecta con Alejandra Montaña — redes, proyectos y contacto para conferencias y alianzas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/alejandra.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:#07102b;
+      --text:#f4f7ff;
+      --muted:#cdd7f4;
+      --blue:#2da8ff;
+      --pink:#ff4fb4;
+      --purple:#8b5cf6;
+      --shadow:0 20px 60px rgba(0,0,0,.35);
+      --max:1380px;
+      --pad: clamp(12px, 3.2vw, 34px);
+      --safe-b: env(safe-area-inset-bottom, 0px);
+      --safe-t: env(safe-area-inset-top, 0px);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior:smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin:0;
+      min-height:100vh;
+      min-height:100dvh;
+      font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(circle at 18% 18%, rgba(38, 147, 255, .16), transparent 22%),
+        radial-gradient(circle at 86% 28%, rgba(255, 79, 180, .18), transparent 24%),
+        radial-gradient(circle at 78% 88%, rgba(139, 92, 246, .12), transparent 24%),
+        linear-gradient(135deg, #020815 0%, #051238 42%, #03081e 100%);
+      overflow-x:hidden;
+      padding-top: var(--safe-t);
+      padding-bottom: var(--safe-b);
+    }
+
+    body::before, body::after {
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:0;
+    }
+    body::before {
+      background-image:
+        radial-gradient(circle at 17% 56%, rgba(68,201,255,.09) 0 2px, transparent 3px),
+        radial-gradient(circle at 31% 64%, rgba(68,201,255,.09) 0 2px, transparent 3px),
+        radial-gradient(circle at 43% 52%, rgba(68,201,255,.12) 0 2px, transparent 3px),
+        radial-gradient(circle at 56% 44%, rgba(68,201,255,.12) 0 2px, transparent 3px),
+        radial-gradient(circle at 72% 36%, rgba(255,79,180,.12) 0 2px, transparent 3px),
+        radial-gradient(circle at 84% 48%, rgba(255,79,180,.12) 0 2px, transparent 3px),
+        linear-gradient(120deg, transparent 0%, transparent 43%, rgba(58,164,255,.16) 43.3%, rgba(58,164,255,.16) 43.7%, transparent 44%),
+        linear-gradient(133deg, transparent 0%, transparent 56%, rgba(58,164,255,.12) 56.2%, rgba(58,164,255,.12) 56.6%, transparent 57%),
+        linear-gradient(154deg, transparent 0%, transparent 68%, rgba(255,79,180,.12) 68.2%, rgba(255,79,180,.12) 68.6%, transparent 69%);
+      opacity:.95;
+    }
+    body::after {
+      background: radial-gradient(circle at 50% 50%, transparent 0, transparent 68%, rgba(0,0,0,.25) 100%);
+    }
+
+    a { color:inherit; text-decoration:none; }
+    img { max-width:100%; display:block; height:auto; }
+
+    .page {
+      width:min(var(--max), calc(100% - (var(--pad) * 2)));
+      margin:0 auto;
+      position:relative;
+      z-index:1;
+      padding-bottom:clamp(24px, 4vw, 32px);
+    }
+
+    .nav {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px 24px;
+      padding:18px 2px 8px;
+      flex-wrap:wrap;
+    }
+
+    .brand {
+      font-family: "Space Grotesk", Manrope, sans-serif;
+      font-weight:800;
+      font-size: clamp(26px, 5vw, 40px);
+      letter-spacing:-.05em;
+      line-height:1;
+    }
+    .brand .dra { color:#2f7bff; }
+    .brand .corazon { color:#ff4fa6; }
+    .brand .ia { color:#3bb3ff; }
+
+    .nav-links {
+      display:flex;
+      align-items:center;
+      gap:6px 14px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+      flex:1 1 auto;
+    }
+    .nav-links a {
+      color:#e7eefc;
+      opacity:.86;
+      font-size:clamp(14px, 1.6vw, 15px);
+      padding:10px 4px;
+      position:relative;
+      min-height:44px;
+      display:inline-flex;
+      align-items:center;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { opacity:1; }
+    .nav-links a.active::after,
+    .nav-links a:hover::after {
+      content:"";
+      position:absolute;
+      left:0; right:0; bottom:1px;
+      height:3px;
+      border-radius:999px;
+      background:linear-gradient(90deg, var(--blue), var(--pink));
+    }
+
+    .nav-cta {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:48px;
+      padding:0 20px;
+      border-radius:16px;
+      font-weight:800;
+      font-size:clamp(14px, 1.5vw, 16px);
+      background:linear-gradient(90deg, #2e8fff, #6f68ff 55%, #ff59b3);
+      box-shadow:0 14px 34px rgba(33,120,255,.28);
+      white-space:nowrap;
+    }
+
+    .hero {
+      display:grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, .9fr);
+      gap:clamp(18px, 3vw, 24px);
+      align-items:start;
+      padding:clamp(20px, 4vw, 40px) 0 18px;
+    }
+
+    .eyebrow {
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      width:fit-content;
+      max-width:100%;
+      padding:10px 16px;
+      border-radius:999px;
+      font-size:clamp(13px, 1.6vw, 15px);
+      font-weight:700;
+      color:#97deff;
+      border:1px solid rgba(156,220,255,.58);
+      background:rgba(2, 14, 45, .52);
+      line-height:1.35;
+    }
+    .eyebrow::before {
+      content:"●";
+      color:#1eb6ff;
+      font-size:14px;
+      line-height:1;
+      flex:0 0 auto;
+    }
+
+    .headline {
+      margin:clamp(16px, 2.5vw, 24px) 0 18px;
+      font-family: "Space Grotesk", Manrope, sans-serif;
+      font-size: clamp(34px, 6.2vw, 102px);
+      font-weight:800;
+      letter-spacing:-.07em;
+      line-height:.95;
+      max-width:780px;
+    }
+    .headline .grad {
+      background:linear-gradient(90deg, #1ea4ff 0%, #4d82ff 32%, #a35cf7 68%, #ff5eb4 100%);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+    .headline .blue {
+      background:linear-gradient(90deg, #18b4ff, #4b72ff);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .lead {
+      margin:0;
+      max-width:760px;
+      color:var(--muted);
+      font-size: clamp(17px, 1.9vw, 31px);
+      line-height:1.45;
+      font-weight:600;
+    }
+    .lead strong { color:#53b7ff; }
+    .sublead {
+      margin:clamp(16px, 2.5vw, 26px) 0 0;
+      max-width:700px;
+      color:rgba(223,231,251,.8);
+      font-size: clamp(15px, 1.28vw, 23px);
+      line-height:1.55;
+    }
+
+    .hero-actions {
+      display:flex;
+      gap:12px 16px;
+      flex-wrap:wrap;
+      margin-top:clamp(20px, 3vw, 30px);
+    }
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:52px;
+      padding:0 24px;
+      border-radius:16px;
+      font-weight:800;
+      font-size:clamp(15px, 1.6vw, 17px);
+      transition:transform .2s ease, box-shadow .2s ease;
+      border:1px solid transparent;
+    }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary {
+      background:linear-gradient(90deg, #2d94ff, #ff5ab2);
+      box-shadow:0 18px 40px rgba(55,115,255,.24);
+    }
+    .btn-secondary {
+      background:rgba(2,10,30,.45);
+      border-color:rgba(81,173,255,.65);
+      color:#fff;
+    }
+
+    .portrait-wrap {
+      position:relative;
+      padding-top:18px;
+      display:flex;
+      justify-content:center;
+      overflow:hidden;
+      width:100%;
+    }
+    .portrait-wrap::before {
+      content:"";
+      position:absolute;
+      width:min(92%, 620px);
+      aspect-ratio:1;
+      border-radius:50%;
+      background: radial-gradient(circle at 30% 30%, rgba(46,160,255,.22), transparent 48%), radial-gradient(circle at 74% 40%, rgba(255,82,177,.22), transparent 40%);
+      filter: blur(2px);
+    }
+    .portrait-ring {
+      position:relative;
+      width:min(100%, 560px);
+      max-width:min(88vw, 560px);
+      aspect-ratio:1;
+      border-radius:50%;
+      padding:clamp(6px, 1.2vw, 10px);
+      background:linear-gradient(135deg, #34b6ff 0%, #5777ff 42%, #ff5ab2 100%);
+      box-shadow:0 0 0 4px rgba(102,97,255,.1), 0 24px 60px rgba(0,0,0,.26);
+    }
+    .portrait-ring::before,
+    .portrait-ring::after {
+      content:"";
+      position:absolute;
+      inset:-22px;
+      border-radius:50%;
+      border:1px solid rgba(85,148,255,.22);
+      pointer-events:none;
+    }
+    .portrait-ring::after { inset:-40px; border-color:rgba(192,89,250,.16); }
+    .portrait-ring > picture {
+      width:100%;
+      height:100%;
+      display:block;
+      border-radius:50%;
+      overflow:hidden;
+      background:#fff;
+      border:clamp(4px, 1vw, 8px) solid rgba(255,255,255,.96);
+    }
+    .portrait {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center top;
+      border-radius:50%;
+    }
+
+    .below {
+      display:grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, .9fr);
+      gap:clamp(14px, 2vw, 22px);
+      margin-top:8px;
+      align-items:start;
+    }
+
+    .panel {
+      background:linear-gradient(180deg, rgba(5,12,35,.88), rgba(4,10,29,.82));
+      border:1px solid transparent;
+      background-clip:padding-box;
+      border-radius:clamp(18px, 2.5vw, 24px);
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+      min-width:0;
+    }
+    .panel::before {
+      content:"";
+      position:absolute;
+      inset:0;
+      padding:1px;
+      border-radius:inherit;
+      background:linear-gradient(90deg, rgba(52,182,255,.9), rgba(123,97,255,.75), rgba(255,90,178,.9));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+              mask-composite: exclude;
+      pointer-events:none;
+    }
+    .panel-inner { padding:clamp(16px, 2.5vw, 24px) clamp(14px, 2vw, 24px) 18px; position:relative; z-index:1; }
+    .panel h2 {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin:0 0 18px;
+      font-family: "Space Grotesk", Manrope, sans-serif;
+      font-size: clamp(22px, 2.4vw, 42px);
+      letter-spacing:-.04em;
+      line-height:1.15;
+    }
+
+    .panel .head-icon {
+      width:clamp(40px, 5vw, 50px);
+      height:clamp(40px, 5vw, 50px);
+      display:grid;
+      place-items:center;
+      border-radius:50%;
+      background:linear-gradient(135deg, rgba(44,165,255,.23), rgba(255,89,179,.22));
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
+      font-size:clamp(18px, 2vw, 24px);
+      flex:0 0 auto;
+    }
+
+    .cards {
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap:12px 16px;
+    }
+
+    .social-card {
+      display:flex;
+      align-items:center;
+      gap:12px 16px;
+      padding:14px 16px;
+      background:rgba(13,22,57,.84);
+      border:1px solid rgba(131,178,255,.18);
+      border-radius:18px;
+      min-height:100px;
+      min-width:0;
+      transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.03);
+    }
+    .social-card:hover {
+      transform:translateY(-3px);
+      border-color:rgba(120,190,255,.45);
+      box-shadow:0 14px 30px rgba(0,0,0,.22);
+    }
+    .social-icon {
+      width:56px;
+      height:56px;
+      border-radius:16px;
+      display:grid;
+      place-items:center;
+      font-size:28px;
+      font-weight:900;
+      flex:0 0 auto;
+      background:rgba(255,255,255,.06);
+      color:#fff;
+      border:1px solid rgba(255,255,255,.1);
+      overflow:hidden;
+    }
+    .social-icon.linkedin { background:linear-gradient(135deg, #1573d8, #3cb5ff); }
+    .social-icon.instagram { background:linear-gradient(135deg, #f58529, #dd2a7b 50%, #8134af 80%, #515bd4); }
+    .social-icon.app { background:linear-gradient(135deg, #152d66, #4d3ff2 52%, #ff58b4); }
+    .social-icon.web { background:linear-gradient(135deg, #00cfff, #2e8dff); }
+    .social-icon.axiora { background:linear-gradient(135deg, #6f55ff, #ff6fc0); }
+    .social-icon.amazon { background:linear-gradient(135deg, #111319, #20253b); }
+    .social-card .copy { min-width:0; }
+    .social-card h3 { margin:0 0 4px; font-size:clamp(16px, 1.6vw, 18px); letter-spacing:-.03em; }
+    .social-card p { margin:0; color:rgba(221,231,252,.82); font-size:clamp(13px, 1.4vw, 15px); line-height:1.35; }
+    .arrow {
+      margin-left:auto;
+      width:36px;
+      height:36px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      background:rgba(255,255,255,.08);
+      color:#fff;
+      flex:0 0 auto;
+      border:1px solid rgba(255,255,255,.08);
+      font-size:18px;
+    }
+
+    .contact-list { display:grid; gap:14px; }
+    .contact-item {
+      display:flex;
+      align-items:flex-start;
+      gap:12px 16px;
+      font-size:clamp(15px, 1.5vw, 17px);
+      color:#ecf2ff;
+      min-width:0;
+    }
+    .contact-item > div:last-child {
+      min-width:0;
+      overflow-wrap:anywhere;
+      word-break:break-word;
+    }
+    .contact-icon {
+      width:34px;
+      height:34px;
+      border-radius:10px;
+      display:grid;
+      place-items:center;
+      font-size:20px;
+      color:#3ec6ff;
+      flex:0 0 auto;
+    }
+    .contact-item span { color:rgba(223,232,252,.88); }
+    .divider {
+      height:1px;
+      margin:18px 0;
+      background:linear-gradient(90deg, rgba(51,190,255,.4), rgba(255,255,255,.08));
+    }
+    .contact-note {
+      display:flex;
+      gap:12px 16px;
+      align-items:flex-start;
+      color:#f1f6ff;
+      font-size:clamp(15px, 1.5vw, 17px);
+      line-height:1.45;
+    }
+    .contact-note strong { display:block; margin-bottom:4px; }
+
+    .footer-pill {
+      margin-top:18px;
+      padding:14px 18px;
+      border-radius:18px;
+      text-align:center;
+      font-size: clamp(14px, 1.8vw, 24px);
+      font-weight:800;
+      letter-spacing:-.03em;
+      color:#dce9ff;
+      background:linear-gradient(180deg, rgba(9,18,48,.88), rgba(8,16,41,.82));
+      border:1px solid transparent;
+      position:relative;
+      overflow:hidden;
+    }
+    .footer-pill::before {
+      content:"";
+      position:absolute;
+      inset:0;
+      padding:1px;
+      border-radius:18px;
+      background:linear-gradient(90deg, rgba(52,182,255,.8), rgba(123,97,255,.7), rgba(255,90,178,.82));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+              mask-composite: exclude;
+      pointer-events:none;
+    }
+    .footer-pill span {
+      background:linear-gradient(90deg, #52bfff, #8d73ff 52%, #ff6ab8 100%);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      display:inline-block;
+      line-height:1.4;
+    }
+
+    .helper {
+      color: rgba(215,226,252,.86);
+      font-size: clamp(14px, 1.4vw, 16px);
+      line-height:1.5;
+      margin-top:10px;
+    }
+
+    .lovable-link {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin-top:14px;
+      color:#9fd6ff;
+      font-weight:700;
+      font-size:clamp(14px, 1.4vw, 16px);
+    }
+    .lovable-link:hover { text-decoration:underline; }
+
+    /* Tablet */
+    @media (max-width: 1100px) {
+      .hero { grid-template-columns: 1fr; }
+      .portrait-wrap { order:-1; padding-top:0; max-width:420px; margin:0 auto; }
+      .portrait-ring { max-width:min(72vw, 380px); }
+      .below { grid-template-columns:1fr; }
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    /* Mobile */
+    @media (max-width: 720px) {
+      .nav {
+        flex-direction:column;
+        align-items:stretch;
+        gap:12px;
+      }
+      .nav-links {
+        justify-content:flex-start;
+        gap:4px 10px;
+      }
+      .nav-cta { width:100%; }
+      .hero { padding-top:12px; }
+      .portrait-ring::before,
+      .portrait-ring::after { display:none; }
+      .portrait-ring { max-width:min(78vw, 300px); }
+      .headline { font-size: clamp(30px, 9.5vw, 48px); }
+      .cards { grid-template-columns:1fr; }
+      .hero-actions { flex-direction:column; }
+      .btn { width:100%; }
+      .arrow { display:none; }
+      .social-card { min-height:88px; }
+      .footer-pill span { font-size: inherit; }
+    }
+
+    /* Small phones */
+    @media (max-width: 400px) {
+      .nav-links a { font-size:13px; padding:8px 2px; }
+      .social-icon { width:48px; height:48px; font-size:22px; border-radius:14px; }
+      .eyebrow { border-radius:16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior:auto; }
+      .btn, .social-card { transition:none; }
+      .btn:hover, .social-card:hover { transform:none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Inicio DraCorazónIA">
+        <span class="dra">Dra</span><span class="corazon">Corazón</span><span class="ia">IA</span>
+      </a>
+
+      <div class="nav-links">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#redes">Redes</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <a class="nav-cta" href="mailto:analizamostunegocio@gmail.com?subject=Invitaci%C3%B3n%20a%20conferencia">Invitar a Conferencia</a>
+    </nav>
+
+    <section id="inicio" class="hero">
+      <div>
+        <div class="eyebrow">Investigadora Internacional en IA · Docente · Conferencista</div>
+        <h1 class="headline">Conecta conmigo y<br>lleva la <span class="blue">IA</span> <span class="grad">con propósito</span><br>más lejos</h1>
+        <p id="sobre-mi" class="lead">Soy <strong>Alejandra Montaña</strong> y desde la investigación, la docencia y los escenarios internacionales, impulso una inteligencia artificial con propósito que transforma organizaciones, empodera personas y construye futuro.</p>
+        <p class="sublead">Aquí encontrarás mis redes sociales, canales oficiales, proyectos digitales y formas directas de contacto para conferencias, alianzas, formación y colaboraciones.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#redes">Ver mis redes →</a>
+          <a class="btn btn-secondary" href="#contacto">Contáctame ✉</a>
+        </div>
+      </div>
+
+      <div class="portrait-wrap" aria-label="Foto de Alejandra Montaña">
+        <div class="portrait-ring">
+          <picture>
+            <source srcset="assets/alejandra.webp" type="image/webp" />
+            <img class="portrait" src="assets/alejandra.jpg" alt="Alejandra Montaña" width="640" height="960" loading="eager" decoding="async" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="below">
+      <div id="redes" class="panel">
+        <div class="panel-inner">
+          <h2><span class="head-icon" aria-hidden="true">✦</span> Mis redes y canales</h2>
+          <div class="cards">
+            <a class="social-card" href="https://www.linkedin.com/in/alejandra-montana/" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon linkedin" aria-hidden="true">in</div>
+              <div class="copy">
+                <h3>LinkedIn</h3>
+                <p>Conecta profesionalmente</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+
+            <a class="social-card" href="https://www.instagram.com/dracorazonia/" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon instagram" aria-hidden="true">◎</div>
+              <div class="copy">
+                <h3>Instagram</h3>
+                <p>@dracorazonia</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+
+            <a class="social-card" href="https://dracorazonia.lovable.app/" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon app" aria-hidden="true">◈</div>
+              <div class="copy">
+                <h3>DraCorazónIA App</h3>
+                <p>Sitio completo en Lovable</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+
+            <a class="social-card" href="https://dracorazonia.com/" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon web" aria-hidden="true">◉</div>
+              <div class="copy">
+                <h3>dracorazonia.com</h3>
+                <p>Sitio oficial</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+
+            <a id="proyectos" class="social-card" href="https://axiora-lab.onrender.com/" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon axiora" aria-hidden="true">✧</div>
+              <div class="copy">
+                <h3>Axiora Lab</h3>
+                <p>Innovación con propósito</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+
+            <a class="social-card" href="https://www.amazon.com/-/es/dp/B0G52C9DPS?psc=1&ref=ppx_pop_dt_b_asin_image" target="_blank" rel="noopener noreferrer">
+              <div class="social-icon amazon" aria-hidden="true">a</div>
+              <div class="copy">
+                <h3>Amazon</h3>
+                <p>Libros y publicaciones</p>
+              </div>
+              <div class="arrow" aria-hidden="true">→</div>
+            </a>
+          </div>
+          <p class="helper">Punto central de visibilidad digital: redes, proyectos y contacto en un solo lugar.</p>
+          <a class="lovable-link" href="https://dracorazonia.lovable.app/" target="_blank" rel="noopener noreferrer">Ver biografía completa → dracorazonia.lovable.app</a>
+        </div>
+      </div>
+
+      <aside id="contacto" class="panel">
+        <div class="panel-inner">
+          <h2><span class="head-icon" aria-hidden="true">✉</span> ¿Cómo contactarme?</h2>
+
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:analizamostunegocio@gmail.com">
+              <div class="contact-icon" aria-hidden="true">✉</div>
+              <div><strong>Email:</strong> <span>analizamostunegocio@gmail.com</span></div>
+            </a>
+
+            <a class="contact-item" href="https://www.linkedin.com/in/alejandra-montana/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon" aria-hidden="true">in</div>
+              <div><strong>LinkedIn:</strong> <span>/in/alejandra-montana</span></div>
+            </a>
+
+            <a class="contact-item" href="https://www.instagram.com/dracorazonia/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon" aria-hidden="true">◎</div>
+              <div><strong>Instagram:</strong> <span>@dracorazonia</span></div>
+            </a>
+
+            <a class="contact-item" href="https://dracorazonia.com/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-icon" aria-hidden="true">🌐</div>
+              <div><strong>Sitio oficial:</strong> <span>dracorazonia.com</span></div>
+            </a>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="contact-note">
+            <div class="contact-icon" aria-hidden="true">✦</div>
+            <div>
+              <strong>Disponible para conferencias, alianzas, formación y proyectos.</strong>
+              Si quieres invitarme a un evento, abrir una colaboración o conocer más sobre mis iniciativas en IA con propósito, este espacio te conecta de forma directa conmigo.
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="footer-pill"><span>✦ Presencia digital · Conferencias · Proyectos · Comunidad ✦</span></div>
+  </main>
+</body>
+</html>
